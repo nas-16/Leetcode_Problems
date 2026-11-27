@@ -12,5 +12,5 @@ class Solution(object):
     def generateParenthesis(self, n):
         ans = []
         self.generate("", 0 , 0 , n, ans)
-        return ans     
+        return ans 
         
