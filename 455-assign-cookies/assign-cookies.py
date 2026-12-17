@@ -2,14 +2,14 @@ class Solution(object):
     def findContentChildren(self, g, s):
         g.sort()
         s.sort()
-        l = 0
-        r = 0
-        count = 0
-        while l < len(s) and r < len(g):
-            if s[l] >= g[r] :
-                count += 1
-                l += 1
-                r += 1
+        cookie_index = 0
+        child_index = 0
+        satisfied_child = 0
+        while cookie_index < len(s) and child_index < len(g):
+            if s[cookie_index] >= g[child_index] :
+                satisfied_child += 1
+                cookie_index += 1
+                child_index += 1
             else :
-                l += 1
-        return count
+                cookie_index += 1
+        return satisfied_child
