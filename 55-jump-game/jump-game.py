@@ -1,9 +1,12 @@
 class Solution(object):
     def canJump(self, nums):
-        max_ind = 0
+        farthest = 0
         for i in range(len(nums)):
-            if i > max_ind :
+            if i > farthest :
                 return False
-            max_ind = max(max_ind,nums[i]+i)
+            farthest = max(farthest,nums[i]+i)
+
+            if farthest >= len(nums) - 1:
+                return True
         return True
         
