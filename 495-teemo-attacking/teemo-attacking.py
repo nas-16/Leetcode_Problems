@@ -5,8 +5,8 @@ class Solution(object):
         for i in range(len(timeSeries)):
             if timeSeries[i] > attacked :
                 poisoned += duration
-                attacked = timeSeries[i]  + (duration )
+                attacked = timeSeries[i] + duration 
             else :
-                poisoned += (timeSeries[i]  + (duration ))- attacked
-                attacked =timeSeries[i] + (duration) 
+                poisoned += (timeSeries[i]  + duration ) - attacked
+                attacked =timeSeries[i] + duration 
         return poisoned
