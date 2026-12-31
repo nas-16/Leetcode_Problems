@@ -12,7 +12,6 @@ class Solution(object):
                 star +=1
             if right > left + star :
                 return False
-                break
         left,right,star = 0,0,0
         for i in range(len(s)-1,-1,-1):
             if s[i] == "(" :
@@ -23,7 +22,6 @@ class Solution(object):
                 star +=1
             if left > right + star :
                 return False
-                break
         return True
             
 
